@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Start Page</title>
+  <style>
+    :root {
+      --bg-color: #242424;
+      --card-bg: #191919;
+      --text-color: rgba(140, 212, 53, 0.66);
+      --accent-color: #E0E0E0;
+      --radius: 12px;
+      --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      --font: 'Inter', system-ui, sans-serif;
+    }
+
+    body {
+      background: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font);
+      margin: 0;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: var(--accent-color);
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.2rem;
+      width: 100%;
+      max-width: 900px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1rem 1.2rem;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    .card h2 {
+      font-size: 1.1rem;
+      margin: 0 0 0.6rem;
+      color: var(--accent-color);
+      border-bottom: 2px solid #e6e6e6;
+      padding-bottom: 0.3rem;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      margin: 0.4rem 0;
+    }
+
+    a {
+      text-decoration: none;
+      color: var(--text-color);
+      transition: color 0.2s;
+    }
+
+    a:hover {
+      color: var(--accent-color);
+    }
+
+    footer {
+      margin-top: auto;
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.7;
+      padding: 1rem 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Bookmarks</h1>
+  
+  <div class="grid">
+    <div class="card">
+      <h2>Work</h2>
+      <ul>
+        <li><a href="https://mail.google.com" target="_blank">Gmail</a></li>
+        <li><a href="https://calendar.google.com" target="_blank">Google Calendar</a></li>
+        <li><a href="https://drive.google.com" target="_blank">Google Drive</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>News</h2>
+      <ul>
+        <li><a href="https://nos.nl/" target="_blank">NOS</a></li>
+        <li><a href="https://tweakers.net" target="_blank">Tweakers</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Tools</h2>
+      <ul>
+        <li><a href="https://github.com" target="_blank">GitHub</a></li>
+        <li><a href="https://chat.openai.com" target="_blank">ChatGPT</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Fun</h2>
+      <ul>
+        <li><a href="https://www.youtube.com" target="_blank">YouTube</a></li>
+        <li><a href="https://www.reddit.com" target="_blank">Reddit</a></li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Work</h2>
+      <ul>
+        <li><a href="https://intranet.sioux.eu/nl/startpagina" target="_blank">Sioux Intranet</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>✨ Keep it KISS ✨</footer>
+</body>
+</html>
+    
